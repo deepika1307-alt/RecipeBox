@@ -1,5 +1,5 @@
 const Recipe = require('../models/Recipe');
-const User = require('../models/User');
+const User = require('../models/user');
 
 // CREATE RECIPE
 const createRecipe = async (req, res) => {
