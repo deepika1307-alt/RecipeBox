@@ -24,7 +24,7 @@ function Login() {
 
         try {
             const response = await fetch(
-                'http://localhost:5000/api/auth/login',
+                'https://recipebox-backend-mhu5.onrender.com/api/auth/login',
                 {
                     method: 'POST',
                     headers: {
@@ -124,4 +124,4 @@ function Login() {
     );
 }
 
-export default Login;
+export default Login;   

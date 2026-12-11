@@ -54,7 +54,7 @@ function Profile() {
             try {
                 // FETCH USER PROFILE
                 const userResponse = await fetch(
-                    `http://localhost:5000/api/users/${id}`
+                    `https://recipebox-backend-mhu5.onrender.com/api/users/${id}`
                 );
 
                 const userData = await userResponse.json();
@@ -72,7 +72,7 @@ function Profile() {
 
                 // FETCH ALL RECIPES
                 const recipeResponse = await fetch(
-                    'http://localhost:5000/api/recipes'
+                    'https://recipebox-backend-mhu5.onrender.com/api/recipes'
                 );
 
                 const recipeData = await recipeResponse.json();

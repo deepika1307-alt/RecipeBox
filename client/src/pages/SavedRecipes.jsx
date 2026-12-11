@@ -15,7 +15,7 @@ function SavedRecipes() {
     const fetchSavedRecipes = async () => {
         try {
             const response = await fetch(
-                'http://localhost:5000/api/users/saved',
+                'https://recipebox-backend-mhu5.onrender.com/api/users/saved',
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -54,7 +54,7 @@ function SavedRecipes() {
     const handleRemoveRecipe = async (recipeId) => {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/users/saved/${recipeId}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/users/saved/${recipeId}`,
                 {
                     method: 'POST',
                     headers: {

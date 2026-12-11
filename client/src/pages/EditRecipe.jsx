@@ -34,7 +34,7 @@ function EditRecipe() {
         const fetchRecipe = async () => {
             try {
                 const response = await fetch(
-                    `http://localhost:5000/api/recipes/${id}`
+                    `https://recipebox-backend-mhu5.onrender.com/api/recipes/${id}`
                 );
 
                 const data = await response.json();
@@ -256,7 +256,7 @@ function EditRecipe() {
                 imageData.append('image', image);
 
                 const uploadResponse = await fetch(
-                    'http://localhost:5000/api/recipes/upload-image',
+                    'https://recipebox-backend-mhu5.onrender.com/api/recipes/upload-image',
                     {
                         method: 'POST',
                         headers: {
@@ -287,7 +287,7 @@ function EditRecipe() {
 
             // SEND UPDATE REQUEST
             const response = await fetch(
-                `http://localhost:5000/api/recipes/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/recipes/${id}`,
                 {
                     method: 'PUT',
                     headers: {

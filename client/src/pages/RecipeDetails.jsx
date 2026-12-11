@@ -67,7 +67,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/recipes/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/recipes/${id}`,
                 {
                     method: 'DELETE',
                     headers: {
@@ -101,7 +101,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/users/${creatorId}`
+                `https://recipebox-backend-mhu5.onrender.com/api/users/${creatorId}`
             );
 
             const data = await response.json();
@@ -137,7 +137,7 @@ function RecipeDetails() {
     const fetchRecipe = async () => {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/recipes/${id}`
+                `https://recipebox-backend-mhu5.onrender.com/api/recipes/${id}`
             );
 
             const data = await response.json();
@@ -181,7 +181,7 @@ function RecipeDetails() {
     const fetchComments = async () => {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/comments/${id}`
+                `https://recipebox-backend-mhu5.onrender.com/api/comments/${id}`
             );
 
             const data = await response.json();
@@ -203,7 +203,7 @@ function RecipeDetails() {
     const fetchRatings = async () => {
         try {
             const response = await fetch(
-                `http://localhost:5000/api/ratings/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/ratings/${id}`,
                 {
                     headers: token
                         ? {
@@ -237,7 +237,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                'http://localhost:5000/api/users/saved',
+                'https://recipebox-backend-mhu5.onrender.com/api/users/saved',
                 {
                     headers: {
                         Authorization: `Bearer ${token}`
@@ -292,7 +292,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/users/follow/${creatorId}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/users/follow/${creatorId}`,
                 {
                     method: 'POST',
                     headers: {
@@ -330,7 +330,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/recipes/${id}/like`,
+                `https://recipebox-backend-mhu5.onrender.com/api/recipes/${id}/like`,
                 {
                     method: 'POST',
                     headers: {
@@ -368,7 +368,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/users/saved/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/users/saved/${id}`,
                 {
                     method: 'POST',
                     headers: {
@@ -406,7 +406,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/ratings/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/ratings/${id}`,
                 {
                     method: 'POST',
                     headers: {
@@ -452,7 +452,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/comments/${id}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/comments/${id}`,
                 {
                     method: 'POST',
                     headers: {
@@ -495,7 +495,7 @@ function RecipeDetails() {
 
         try {
             const response = await fetch(
-                `http://localhost:5000/api/comments/${commentId}`,
+                `https://recipebox-backend-mhu5.onrender.com/api/comments/${commentId}`,
                 {
                     method: 'DELETE',
                     headers: {

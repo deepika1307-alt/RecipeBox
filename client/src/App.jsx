@@ -8,12 +8,12 @@ import {
 } from 'react-router-dom';
 
 import Login from './pages/Login';
-import Register from './pages/Register';
+import Register from './pages/register';
 import CreateRecipe from './pages/CreateRecipe';
 import EditRecipe from './pages/EditRecipe';
 import SavedRecipes from './pages/SavedRecipes';
 import RecipeDetails from './pages/RecipeDetails';
-import Feed from './pages/Feed';
+import Feed from './pages/feed';
 import Profile from './pages/Profile';
 
 import './App.css';
@@ -82,7 +82,7 @@ function HomePage() {
             try {
 
                 const response = await fetch(
-                    'http://localhost:5000/api/recipes'
+                    'https://recipebox-backend-mhu5.onrender.com/api/recipes'
                 );
 
                 const data = await response.json();

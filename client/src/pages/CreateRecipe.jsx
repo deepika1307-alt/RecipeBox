@@ -199,7 +199,7 @@ function CreateRecipe() {
             imageData.append('image', image);
 
             const uploadResponse = await fetch(
-                'http://localhost:5000/api/recipes/upload-image',
+                'https://recipebox-backend-mhu5.onrender.com/api/recipes/upload-image',
                 {
                     method: 'POST',
                     headers: {
@@ -225,7 +225,7 @@ function CreateRecipe() {
             };
 
             const recipeResponse = await fetch(
-                'http://localhost:5000/api/recipes',
+                'https://recipebox-backend-mhu5.onrender.com/api/recipes',
                 {
                     method: 'POST',
                     headers: {
