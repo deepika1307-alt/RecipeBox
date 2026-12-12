@@ -1,0 +1,13 @@
+RECIPEBOX – LIVE PROJECT DETAILS
+
+Live Website:
+https://recipe-mj8ffv8et-deepika-de87.vercel.app
+
+GitHub Repository:
+https://github.com/deepika1307-alt/RecipeBox
+
+Backend:
+https://recipebox-backend-mhu5.onrender.com
+
+Project:
+RecipeBox – A Collaborative Recipe Sharing Platform
