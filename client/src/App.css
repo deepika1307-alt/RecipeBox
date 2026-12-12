@@ -3292,3 +3292,102 @@
         gap: 8px;
     }
 }
+/* =================================
+   RECIPEBOX - MOBILE NAVBAR FIX
+================================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        width: 100%;
+        padding: 20px 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        height: auto;
+        box-sizing: border-box;
+    }
+
+    .navbar .logo {
+        font-size: 34px;
+        width: 100%;
+        text-decoration: none;
+    }
+
+    /* Navigation links */
+
+    .nav-links {
+        order: 2;
+        display: flex;
+        width: 100%;
+        gap: 22px;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding: 8px 0;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-links a {
+        flex-shrink: 0;
+        font-size: 14px;
+        text-decoration: none;
+    }
+
+    /* Action buttons */
+
+    .nav-actions {
+        order: 3;
+        display: flex;
+        width: 100%;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .nav-actions a {
+        font-size: 13px;
+        padding: 11px 15px;
+        border-radius: 30px;
+        white-space: nowrap;
+        text-decoration: none;
+        box-sizing: border-box;
+    }
+
+    .nav-actions .login-btn {
+        border: 1px solid #e5ded4;
+    }
+
+    .nav-actions .signup-btn {
+        background: #bd7055;
+        color: white;
+    }
+
+}
+
+/* Smaller phones */
+
+@media (max-width: 400px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 17px;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .nav-actions a {
+        font-size: 12px;
+        padding: 10px 12px;
+    }
+
+}
